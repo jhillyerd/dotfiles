@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.6.0",
   "defaultProvider": "zai",
   "defaultModel": "glm-5.3",
   "defaultTools": [
@@ -13,7 +13,7 @@
   ],
   "theme": "dark",
   "enabledModels": [
-    "zai/glm-5.3",
+    "zai/glm-5.4",
     "zai/glm-5.3-flash",
     "bifrost/deepseek/deepseek-v4-pro",
     "bifrost/deepseek/deepseek-flash",
